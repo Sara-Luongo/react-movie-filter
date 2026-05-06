@@ -1,4 +1,14 @@
-import HelloClasse154 from "./components/HelloClasse154";
+import { useState, useEffect } from "react"
+const films = [
+  { title: 'Inception', genre: 'Fantascienza' },
+  { title: 'Il Padrino', genre: 'Thriller' },
+  { title: 'Titanic', genre: 'Romantico' },
+  { title: 'Batman', genre: 'Azione' },
+  { title: 'Interstellar', genre: 'Fantascienza' },
+  { title: 'Pulp Fiction', genre: 'Thriller' },
+];
+const [listaFilms, setListaFilms] = useState(films);
+
 
 function App() {
   return (
